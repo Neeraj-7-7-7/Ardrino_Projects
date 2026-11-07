@@ -1,4 +1,4 @@
-# 🔧 Arduino Projects
+#🔧 Arduino Projects
 
  collection of my Arduino-based projects and experiments, covering, embedded systems, automation, and IoT.
 
